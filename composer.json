@@ -1,5 +1,5 @@
 {
-    "name": "alura/buscador-cursos",
+    "name": "fernando/buscador-cursos",
     "description": "projeto que busca os cursos no site da alura",
     "type": "library",
     "authors": [
